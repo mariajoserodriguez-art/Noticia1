@@ -1,0 +1,76 @@
+<style>
+body{
+background-color:pink
+}
+</style>
+
+<h2>Fecha:viernes 17 de abril 2026<h2>
+<style>
+h2{
+font-family:Comic Sans MS;
+text aling:center;
+</style>
+
+
+
+
+<h1>ALERTA DE ULTIMA HORA HOY VIERNES A LAS 10 DE LA MAÑANA SE DETECTARÓN SUSTANCIAS RADIOACTIVAS CERCA DE LAS INSTALACIONES PETROLERAS DE VILLAVICENCIO.</h1>
+<style>
+h1{
+color:#000000;
+background-color:#D097DE;
+font-family:Comic Sans MS;
+text aling:center;
+</style>
+
+<p>Alerta ambiental genera incertidumbre en la región mientras autoridades y organismos internacionales evalúan la veracidad del presunto hallazgo.</p>
+
+
+<style>
+p{
+font-size:18px;
+line-height:1.8;
+text-align:justify;
+background-color:#D6ACDE;
+color: black;
+}
+</style>
+
+
+
+
+
+
+<img class="foto" src="https://www.bloomberglinea.com/resizer/v2/MNSI3RBXBVHQBOS62FDBHF77IQ.jpg?auth=98ffa7c422cb0473ffcc8b38f9ff19943f294a554a60c24fa60ff7c49d4a9ef2&width=800&height=477&quality=80&smart=true">
+
+<style>
+.foto{
+width:450px;
+height:250px;
+display:block;
+margin:auto;
+}
+</style>
+
+
+
+
+<p class="p1">Autoridades locales reportaron el presunto hallazgo de sustancias radioactivas en zonas cercanas a instalaciones petroleras en Villavicencio, generando preocupación entre habitantes y trabajadores del sector. Según La Organización Mundial de la Salud, , niveles inusuales de radiación habrían sido detectados durante inspecciones rutinarias, aunque aún no existe un informe técnico concluyente. Algunos testigos afirman haber observado presencia de equipos especializados en la zona, lo que incrementó la incertidumbre. Sin embargo, las empresas involucradas no han emitido declaraciones claras al respecto. Expertos independientes advierten que la información difundida podría estar incompleta o mal interpretada. Mientras tanto, la comunidad permanece a la espera de un pronunciamiento oficial que esclarezca la situación </p> 
+
+<style>
+.p1{
+font-size:18px;
+line-height:1.8;
+text-align:justify;
+background-color:#D097DE;
+color: black;
+}
+</style>
+
+
+<h4>Autor:María José Rodríguez Diaz.</h4>
+<style>
+h4{
+font-family:Comic Sans MS;
+text aling:center;
+</style>
